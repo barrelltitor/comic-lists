@@ -1,0 +1,1009 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ReadingList>
+  <Name>Spider-Man 1962-1999 - Expanded + Retcons - 06 - Clone Saga</Name>
+  <Books>
+    <Book Series="Spider-Man 2099" Number="23" Volume="1992" Year="1994">
+      <Database Name="stump" Issue="1482d295-ba04-4ccc-8d1a-c9166d7dfa76" />
+    </Book>
+    <Book Series="Spider-Man: The Lost Years" Number="0" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="9354fa04-3d83-4d63-af9f-01d046baa13f" />
+    </Book>
+    <Book Series="Spider-Man: The Lost Years" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="c738c949-c1ab-41b3-a888-3dad28743461" />
+    </Book>
+    <Book Series="Spider-Man: The Lost Years" Number="2" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="19b53a57-097f-4595-a44e-6e423c387824" />
+    </Book>
+    <Book Series="Spider-Man: The Lost Years" Number="3" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="0e90ba41-6937-42b6-b684-1c3053923107" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="117" Volume="1985" Year="1994">
+      <Database Name="stump" Issue="7ca06f15-385b-435e-926f-46231777292f" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="394" Year="1994">
+      <Database Name="stump" Issue="05621474-8af1-4b70-a113-c6fd22a76ebb" />
+    </Book>
+    <Book Series="Spider-Man" Number="51" Volume="1990" Year="1994">
+      <Database Name="stump" Issue="f6fc8d33-d41c-4db5-8ca3-f69c7519975d" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="217" Volume="1976" Year="1994">
+      <Database Name="stump" Issue="de67a64a-8b67-47f3-ab4b-becb09636429" />
+    </Book>
+    <Book Series="Captain America" Number="432" Volume="1968" Year="1994">
+      <Database Name="stump" Issue="3517a7a6-880c-48a4-8183-e6c4000ebede" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="24" Volume="1992" Year="1994">
+      <Database Name="stump" Issue="886ec4d0-796b-45ab-a0b2-014583a1846f" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="118" Volume="1985" Year="1994">
+      <Database Name="stump" Issue="8553b4e2-8dbe-4910-84c9-3afa9b5a76df" />
+    </Book>
+    <Book Series="Spider-Man Unlimited" Number="7" Volume="1993" Year="1994">
+      <Database Name="stump" Issue="b9ac0929-eeea-47f6-bbe4-af894ddbda1e" />
+    </Book>
+    <Book Series="Spider-Man" Number="52" Volume="1990" Year="1994">
+      <Database Name="stump" Issue="792a4bef-71f1-4ed5-b239-9bd3134c5d33" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="119" Volume="1985" Year="1994">
+      <Database Name="stump" Issue="fd2f077e-8f21-497e-b07e-a4a732723300" />
+    </Book>
+    <Book Series="Spider-Man" Number="53" Volume="1990" Year="1994">
+      <Database Name="stump" Issue="34a5308a-82e5-41ad-8347-9614abd70bac" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="395" Year="1994">
+      <Database Name="stump" Issue="baaf38aa-d835-4506-8ba8-319f9d46beaa" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="218" Volume="1976" Year="1994">
+      <Database Name="stump" Issue="d5382add-bd39-4e2a-82db-cebb80514821" />
+    </Book>
+    <Book Series="Ghost Rider 2099" Number="7" Volume="1994" Year="1994">
+      <Database Name="stump" Issue="e0a5d12a-9168-40a2-93df-763a66d8feb0" />
+    </Book>
+    <Book Series="Marvel Tales" Number="291" Volume="1966" Year="1994">
+      <Database Name="stump" Issue="3faa58c4-5c08-4427-b5c1-2239ab245dca" />
+    </Book>
+    <Book Series="Silver Sable and the Wild Pack" Number="30" Volume="1992" Year="1994">
+      <Database Name="stump" Issue="c55969f1-a9db-4932-892f-8e61a6fb7bc4" />
+    </Book>
+    <Book Series="The New Warriors" Number="53" Volume="1990" Year="1994">
+      <Database Name="stump" Issue="0f1dda8f-6555-48b0-a8c4-a1afccfbe106" />
+    </Book>
+    <Book Series="What If...?" Number="67" Volume="1989" Year="1994">
+      <Database Name="stump" Issue="77c5de04-2890-4630-98fb-63c27f8f591c" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="25" Volume="1992" Year="1994">
+      <Database Name="stump" Issue="3da87525-30a1-4db3-9267-0a40ed195bc9" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="396" Year="1994">
+      <Database Name="stump" Issue="8e0d072c-b228-4d7f-a153-8ebd454d9cfb" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="219" Volume="1976" Year="1994">
+      <Database Name="stump" Issue="65f217e8-d491-442c-a42b-1bbda75249a4" />
+    </Book>
+    <Book Series="Marvel Holiday Special" Number="1994" Volume="1991" Year="1994">
+      <Database Name="stump" Issue="1ddee316-3f06-4161-ab55-bb4a5ea820aa" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="1" Volume="1994" Year="1994">
+      <Database Name="stump" Issue="177de306-a841-4941-8efc-bc358ff1e4f7" />
+    </Book>
+    <Book Series="What If...?" Number="68" Volume="1989" Year="1994">
+      <Database Name="stump" Issue="23990e25-7cb6-42ba-ba12-ffad865fe76b" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="26" Volume="1992" Year="1994">
+      <Database Name="stump" Issue="3c752d32-46ca-4ebe-9d17-8675330cba37" />
+    </Book>
+    <Book Series="Spider-Man Drakes Cakes Mini Comics Series 2" Number="1" Volume="1994" Year="1994">
+      <Database Name="stump" Issue="673240ec-46db-4f08-b423-bed92157e6f4" />
+    </Book>
+    <Book Series="Spider-Man Drakes Cakes Mini Comics Series 2" Number="2" Volume="1994" Year="1994">
+      <Database Name="stump" Issue="88c7aa9e-b319-419f-850d-2134f6690818" />
+    </Book>
+    <Book Series="Spider-Man Drakes Cakes Mini Comics Series 2" Number="3" Volume="1994" Year="1994">
+      <Database Name="stump" Issue="5db52769-e05d-4b02-8c65-54787e2ce8c0" />
+    </Book>
+    <Book Series="Spider-Man Drakes Cakes Mini Comics Series 2" Number="4" Volume="1994" Year="1994">
+      <Database Name="stump" Issue="b5eb85a3-f932-4197-ae73-b4caa46f3e66" />
+    </Book>
+    <Book Series="Spider-Man Drakes Cakes Mini Comics Series 2" Number="5" Volume="1994" Year="1994">
+      <Database Name="stump" Issue="fdee827b-95e3-48cd-9f12-ebb91dd78277" />
+    </Book>
+    <Book Series="Venom: Separation Anxiety" Number="1" Volume="1994" Year="1994">
+      <Database Name="stump" Issue="551ca4a8-837e-4f17-8e00-c0e4506b7290" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="120" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="84bd76b9-1177-4757-819a-ea1da03d2f00" />
+    </Book>
+    <Book Series="Spider-Man" Number="54" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="59dc758b-be45-4dba-af97-6971ba504c03" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="121" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="b9d4ce0d-e3ca-48ad-b0a5-648c88f5617b" />
+    </Book>
+    <Book Series="Spider-Man" Number="55" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="f15eecbf-e840-46db-8515-bb1303a1c493" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="397" Year="1995">
+      <Database Name="stump" Issue="1c12829a-d961-449c-b90e-3a737a907009" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="220" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="86f602d6-4615-414d-9cd9-692c3d901746" />
+    </Book>
+    <Book Series="2099 Unlimited" Number="7" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="81a5cff9-89a5-4e8c-9c41-fc31c8d89860" />
+    </Book>
+    <Book Series="Punisher: Year One" Number="2" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="7e9ea328-0caf-4764-b5e3-9cb3c8e5dd5e" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="2" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="b1c1522c-5e5b-4892-ad06-94a21de8f6ff" />
+    </Book>
+    <Book Series="Spider-Man: The Power of Terror" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="84757d7d-d9db-48ed-9375-c7c8ba11efef" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="27" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="baed7af9-7276-400d-86a5-2aafc2cde370" />
+    </Book>
+    <Book Series="Venom: Separation Anxiety" Number="2" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="48521d07-8529-479e-9070-dbabb2691bf1" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="398" Year="1995">
+      <Database Name="stump" Issue="965694c5-7d78-4bd7-84eb-654ea707e53e" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="221" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="2f5c2da6-8de8-4e22-a9b6-d3dfa5eafa75" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="3" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="1ad56112-d9c1-4e56-aa05-ea3dfa13d594" />
+    </Book>
+    <Book Series="Spider-Man: The Power of Terror" Number="2" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="2c2f29db-8036-4647-8320-ac909c092c92" />
+    </Book>
+    <Book Series="Spider-Man: Friends and Enemies" Number="1" Volume="1995" Year="1995">
+      <Database Name="cv" Series="9082" Issue="64972" />
+    </Book>
+    <Book Series="Spider-Man: Friends and Enemies" Number="2" Volume="1995" Year="1995">
+      <Database Name="cv" Series="9082" Issue="64975" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="28" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="cee8db62-9eeb-4b13-8ab0-ac3842405614" />
+    </Book>
+    <Book Series="Secret Defenders" Number="25" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="1df658f4-2aea-40aa-8d70-2ddc1fbb62f3" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="4" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="bc502076-1b45-49cf-8371-85a5ea4f7b2e" />
+    </Book>
+    <Book Series="Spider-Man: The Power of Terror" Number="3" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="e4477e70-7459-413b-8403-4130dd9eb6d1" />
+    </Book>
+    <Book Series="Spider-Man: Friends and Enemies" Number="3" Volume="1995" Year="1995">
+      <Database Name="cv" Series="9082" Issue="64978" />
+    </Book>
+    <Book Series="Spider-Man: Friends and Enemies" Number="4" Volume="1995" Year="1995">
+      <Database Name="cv" Series="9082" Issue="64981" />
+    </Book>
+    <Book Series="Spider-Man: Funeral for an Octopus" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="d9ecff99-96b3-4efa-ab11-fda5ccda0345" />
+    </Book>
+    <Book Series="Spider-Man: Funeral for an Octopus" Number="2" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="30258fe6-bc82-41fd-b979-626a11fcf62f" />
+    </Book>
+    <Book Series="Spider-Man: Funeral for an Octopus" Number="3" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="83fe76ea-a318-4066-8675-55c8f532a2be" />
+    </Book>
+    <Book Series="Spider-Man Unlimited" Number="8" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="a8eba507-a5bb-46a1-b88b-bb88d86c239b" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="122" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="13443eca-f85f-44a3-9cdc-a08b76be0830" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="399" Year="1995">
+      <Database Name="stump" Issue="2f8fa6f0-8ca6-40cc-8c77-ccd950b9af4c" />
+    </Book>
+    <Book Series="Spider-Man" Number="56" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="a9b398cf-8323-4228-9274-d3ae73d210c6" />
+    </Book>
+    <Book Series="Spider-Man: The Clone Journal" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="3368c6d2-ca16-4979-af8b-409164e7a5fe" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="222" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="90a81518-e6aa-4450-bd8f-73683924a455" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="29" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="79c66ab6-502c-4cd7-953a-849cf6d9c1fd" />
+    </Book>
+    <Book Series="2099 Unlimited" Number="8" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="8cee1674-70b9-4d1b-9ff5-fe3d043990f1" />
+    </Book>
+    <Book Series="Silver Sable and the Wild Pack" Number="35" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="5f31bc0e-f633-46b6-ac7f-57f1eeca8e75" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="5" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="5ce23949-7db7-4ba1-b675-182fb634b014" />
+    </Book>
+    <Book Series="Spider-Man: The Power of Terror" Number="4" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="a6714484-b2f2-43d8-a060-25e899239b17" />
+    </Book>
+    <Book Series="What If...?" Number="72" Volume="1989" Year="1995">
+      <Database Name="stump" Issue="b0386c76-90dd-4f9e-80b7-58672f2a9d33" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="123" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="1f36243a-95b1-419e-b936-27d636afd1fe" />
+    </Book>
+    <Book Series="Amazing Spider-Man Super Special" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="08dce195-eb6f-4fc2-88d4-a39586e5b8c4" />
+    </Book>
+    <Book Series="Spider-Man Super Special" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="374bc141-7ae6-40ea-8fb1-afd4f8afc32b" />
+    </Book>
+    <Book Series="Venom Super Special" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="b88b94e6-6919-4f23-913b-c81d8997d2df" />
+    </Book>
+    <Book Series="Spectacular Spider-Man Super Special" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="7741dae5-0d24-4513-b0f4-e7564e2e10f6" />
+    </Book>
+    <Book Series="Web of Spider-Man Super Special" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="8a7be80f-e847-4d50-a132-2c39eef9709f" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="400" Year="1995">
+      <Database Name="stump" Issue="6a983f0f-1a71-4a90-9d8d-0bc9f7ec525b" />
+    </Book>
+    <Book Series="Spider-Man" Number="57" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="74d4357f-0c00-441b-850d-3c4093fb58a8" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="223" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="acd61917-8ca5-4f9d-b18a-192b63e9d84e" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="30" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="69ed5990-4d6e-46ba-82ce-f19f718b0bde" />
+    </Book>
+    <Book Series="2099 A.D." Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="55156658-c57a-4a9c-97b4-6ed7490ef6fc" />
+    </Book>
+    <Book Series="Doom 2099" Number="29" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="0fe6870b-0c56-4e38-baf1-b3bfdd5bf87f" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="6" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="cef60d75-4f65-49b4-8049-014d54927289" />
+    </Book>
+    <Book Series="Wolverine vs. Spider-Man" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="cdf5d877-0b68-4aac-b954-3d3bdf6669d0" />
+    </Book>
+    <Book Series="X-Universe" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="517c1d27-a00a-4913-bdb4-05b79d846dd8" />
+    </Book>
+    <Book Series="The New Warriors" Number="59" Volume="1990" Year="1995">
+      <Database Name="cv" Series="4407" Issue="70252" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="124" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="85295b65-e704-445d-8123-5d8d95507e95" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="401" Year="1995">
+      <Database Name="stump" Issue="1db6ac53-4e8d-49b2-bf09-c3303096c62a" />
+    </Book>
+    <Book Series="Spider-Man" Number="58" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="4d134cde-fb74-4f7a-accf-9a0fb506cba2" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="224" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="702a6c72-1d26-428e-9614-79973f6b7dc9" />
+    </Book>
+    <Book Series="Spider-Man Unlimited" Number="9" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="9714daff-12f1-414e-a395-40dce0dfb1a0" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="31" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="c3382f35-fcb4-4254-874c-1310582b0d46" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="7" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="300d1cd1-7169-48a6-b678-93b1b643dd3e" />
+    </Book>
+    <Book Series="The New Warriors" Number="60" Volume="1990" Year="1995">
+      <Database Name="cv" Series="4407" Issue="41019" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="125" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="2085168e-4ed9-495d-b6b9-90f176465c9c" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="402" Year="1995">
+      <Database Name="stump" Issue="1671c5e9-907a-46e0-aac6-ce700ff2418e" />
+    </Book>
+    <Book Series="Spider-Man" Number="59" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="74985a84-43bf-44f7-b21e-add38b34716c" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="225" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="f5e2a8fe-99ed-49c9-87e3-eda986b48aca" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="32" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="8393f970-4898-47f2-b6ac-b15339eb7138" />
+    </Book>
+    <Book Series="2099 Unlimited" Number="9" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="7b828a35-e0e1-4fc5-b082-8f6c782768e9" />
+    </Book>
+    <Book Series="Double Edge: Alpha" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="e35101c0-94af-4424-a766-ab29c8407e26" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="8" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="4b525e17-3ae5-4c35-9e39-c42d26c9c614" />
+    </Book>
+    <Book Series="What If...?" Number="75" Volume="1989" Year="1995">
+      <Database Name="stump" Issue="fdb7f05b-dc5a-4e89-8710-47be6e8f644d" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="126" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="f824daab-79c3-4e7e-826d-ba1bb091a4ea" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="403" Year="1995">
+      <Database Name="stump" Issue="223b3b92-3360-42a6-ba27-09858acfb0df" />
+    </Book>
+    <Book Series="Spider-Man" Number="60" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="731535d6-cf54-480f-9ea2-5429661be06f" />
+    </Book>
+    <Book Series="Spider-Man 2099 Meets Spider-Man" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="bb5579ae-e6cf-4b73-9430-89df69663ac3" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="226" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="ef054bdd-5a79-4734-8401-b986bb3e0689" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="33" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="c7984e2c-2035-460e-8528-aaf3aa96a33c" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="34" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="99e7d799-7105-438f-8a40-4a9ff89919fd" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="9" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="4017d2f0-d576-43cc-9ee9-72541a00fa55" />
+    </Book>
+    <Book Series="What If...?" Number="76" Volume="1989" Year="1995">
+      <Database Name="stump" Issue="73d35b04-f08e-44cb-8fce-d24011fe22d4" />
+    </Book>
+    <Book Series="Spider-Man: The Jackal Files" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="6066f6c0-b057-4bb6-a6fd-41cef2f04e19" />
+    </Book>
+    <Book Series="The New Warriors" Number="61" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="a4ae3caa-29a0-44e2-a17f-6a89aee1664a" />
+    </Book>
+    <Book Series="Spider-Man: Maximum Clonage Alpha" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="4f13f28f-17d2-4bac-a0ab-8138ec2a95a2" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="127" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="6cd61d0d-e53e-4b71-ae7c-ffdd37053ac2" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="404" Year="1995">
+      <Database Name="stump" Issue="a1a19986-0389-4edd-8149-5b20d5a461a3" />
+    </Book>
+    <Book Series="Spider-Man" Number="61" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="937583f9-47d5-4f1b-b897-b78a3b74fdfa" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="227" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="f5132e54-4668-43e6-9b46-c685cd4a3e58" />
+    </Book>
+    <Book Series="Spider-Man: Maximum Clonage Omega" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="c8887ce1-67e6-4a01-91d5-1332febd0e2c" />
+    </Book>
+    <Book Series="Doom 2099" Number="33" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="d9317c51-e6d4-4630-872d-fd399b319d83" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="35" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="fb918a75-94ea-49d2-8ebb-f92c891cb7bb" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="10" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="41ea6dbc-ebbb-4519-932f-748bf066e236" />
+    </Book>
+    <Book Series="Spider-Man and Batman" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="f43a0873-504d-4131-8bdc-2eaf296da7c4" />
+    </Book>
+    <Book Series="The New Warriors" Number="62" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="4c7b5d5b-e3ea-4c53-9108-3f6a7ab341e2" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="128" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="1cf58ebb-fe1b-4565-b1db-fa3e06cfe439" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="405" Year="1995">
+      <Database Name="stump" Issue="6c3d4bd8-23db-4c4b-b5d1-60d072ff7064" />
+    </Book>
+    <Book Series="Spider-Man" Number="62" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="730a5d7d-7481-4079-85b4-4dfbb3083b0e" />
+    </Book>
+    <Book Series="Spider-Man Unlimited" Number="10" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="75aa3190-5369-433d-95aa-354594aa60ad" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="228" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="e3eb3956-7710-401b-98d1-f3947490edcc" />
+    </Book>
+    <Book Series="2099 Unlimited" Number="10" Volume="1993" Year="1995">
+      <Database Name="stump" Issue="16a3b8b6-8c16-4171-8885-a6c43dfe1791" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="36" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="22b03cd3-1d6d-47b0-972e-295823d43d1b" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="11" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="3b89ddec-ae6d-481b-a571-da548ce96955" />
+    </Book>
+    <Book Series="What If...?" Number="78" Volume="1989" Year="1995">
+      <Database Name="stump" Issue="1518d7ee-d3f7-491c-bb25-e0c9eea3422a" />
+    </Book>
+    <Book Series="Web of Spider-Man" Number="129" Volume="1985" Year="1995">
+      <Database Name="stump" Issue="43a588c1-cd49-49ba-a156-1a074ac8d20f" />
+    </Book>
+    <Book Series="The New Warriors" Number="63" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="7b20ceee-b615-4d84-aa85-33544cdd4f79" />
+    </Book>
+    <Book Series="The New Warriors" Number="64" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="b33c067b-2e94-4ed9-8c6a-8b36af901f7a" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="406" Year="1995">
+      <Database Name="stump" Issue="00f1f2ab-0519-47e8-983f-66a0c6698407" />
+    </Book>
+    <Book Series="Spider-Man" Number="63" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="f8d3cf47-3fc1-46da-a2b9-29f6c09e512f" />
+    </Book>
+    <Book Series="Spider-Man Team-Up" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="a0662898-70e5-4a2f-a0a9-bbb676dac728" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="229" Volume="1976" Year="1995">
+      <Database Name="stump" Issue="e15dc07b-9343-4227-98bd-2426a6a593ef" />
+    </Book>
+    <Book Series="Green Goblin" Number="1" Volume="1995" Year="1995">
+      <Database Name="cv" Series="18471" Issue="108450" />
+    </Book>
+    <Book Series="The New Warriors" Number="65" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="4755cf5a-1785-49b6-9b44-5b3bb003fdd4" />
+    </Book>
+    <Book Series="Scarlet Spider Unlimited" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="db8cccaa-8e17-402b-99e2-ac35c8c0cf12" />
+    </Book>
+    <Book Series="Web of Scarlet Spider" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="e092e675-0b5d-4045-a7ad-3ebeead0e415" />
+    </Book>
+    <Book Series="The Amazing Scarlet Spider" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="ccfdeef8-aac6-4210-a0a9-a320dea4b629" />
+    </Book>
+    <Book Series="Scarlet Spider" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="41a66786-e988-42d3-ab1a-696820f7c4bc" />
+    </Book>
+    <Book Series="The Spectacular Scarlet Spider" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="0c749b74-c73c-45e1-b55d-ee1a1a002cb0" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="37" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="34e968b5-5318-495c-9171-2f890d0efd27" />
+    </Book>
+    <Book Series="Spider-Man 2099 Special" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="2e92e048-d709-4f41-b2fb-7bab24dafc36" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="12" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="f013348f-879c-4e88-b22f-34eeb6e098b5" />
+    </Book>
+    <Book Series="Punisher Kills the Marvel Universe" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="57824f52-1733-4f0c-8c7f-e0707275409d" />
+    </Book>
+    <Book Series="Spider-Man: The Parker Years" Number="1" Volume="1995" Year="1995">
+      <Database Name="cv" Series="20257" Issue="120918" />
+    </Book>
+    <Book Series="Green Goblin" Number="2" Volume="1995" Year="1995">
+      <Database Name="cv" Series="18471" Issue="109319" />
+    </Book>
+    <Book Series="Web of Scarlet Spider" Number="2" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="f9307fc7-01d3-455d-814d-8fcabc4b8453" />
+    </Book>
+    <Book Series="The Amazing Scarlet Spider" Number="2" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="a1173756-ca27-4f9c-b882-fc4034c09e8a" />
+    </Book>
+    <Book Series="Green Goblin" Number="3" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="ae289478-d1dd-4ba9-a59c-fc261497ad8d" />
+    </Book>
+    <Book Series="The New Warriors" Number="66" Volume="1990" Year="1995">
+      <Database Name="stump" Issue="56941696-e922-4025-979b-7f7ec4cc93be" />
+    </Book>
+    <Book Series="Scarlet Spider" Number="2" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="9e6b9b07-7794-4ca6-a31d-90c943589329" />
+    </Book>
+    <Book Series="The Spectacular Scarlet Spider" Number="2" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="f97b6ac6-59b2-47b5-b62d-653b6200e956" />
+    </Book>
+    <Book Series="2099 A.D. Apocalypse" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="db68b78a-8995-4262-a31f-0bb568737f85" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="38" Volume="1992" Year="1995">
+      <Database Name="stump" Issue="0f9736c0-60a1-4f1e-9eff-e592f4725b6e" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="13" Volume="1994" Year="1995">
+      <Database Name="stump" Issue="df9e9ffa-3163-42e1-958a-55ba930909c5" />
+    </Book>
+    <Book Series="Sensational Spider-Man Wizard Mini Comic" Number="3" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="e68ddfbc-e33c-4831-a65b-ce35dc6b9fa6" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="0" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="ae2466ca-b55d-45f3-a745-6c13971fd00b" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="407" Year="1996">
+      <Database Name="stump" Issue="e7e7709a-404c-4775-9010-334fc7f1d063" />
+    </Book>
+    <Book Series="Spider-Man" Number="64" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="828b4caf-ba89-4822-8085-a08e9f0841b0" />
+    </Book>
+    <Book Series="Web of Scarlet Spider" Number="3" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="af45daf7-bb92-4d8c-b780-05bce5c2a5c3" />
+    </Book>
+    <Book Series="The New Warriors" Number="67" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="5fca12c8-754e-4030-bf8e-196602a167de" />
+    </Book>
+    <Book Series="Web of Scarlet Spider" Number="4" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="09513a4b-bf1b-4634-8db4-9e0a36af292f" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="230" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="d8027b02-c01e-4363-bead-65e232509119" />
+    </Book>
+    <Book Series="2099 A.D. Genesis" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="4d38dae1-eac5-433a-a5ce-907cb93281df" />
+    </Book>
+    <Book Series="Marvel Holiday Special" Number="1996" Volume="1991" Year="1996">
+      <Database Name="stump" Issue="a3118c98-7191-42a2-9529-7bfa0ee4f820" />
+    </Book>
+    <Book Series="Savage Hulk" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="d7418dc0-6133-4475-b8d6-2a12cb6d1a70" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="39" Volume="1992" Year="1996">
+      <Database Name="stump" Issue="f829193d-e6a5-4e3b-b6b5-42a54fc6f468" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="14" Volume="1994" Year="1996">
+      <Database Name="stump" Issue="15693c31-191f-4012-be0f-c9dc20641353" />
+    </Book>
+    <Book Series="Spider-Man/Punisher: Family Plot" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="ea8dcfc6-b3a2-465c-8856-0e8c1611997e" />
+    </Book>
+    <Book Series="Spider-Man/Punisher: Family Plot" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="8ab8836e-5203-4a3a-b14c-ec6bf1fa42d7" />
+    </Book>
+    <Book Series="Venom: Along Came A Spider" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="44345290-c7e2-4c1d-a280-7e12810e4316" />
+    </Book>
+    <Book Series="Venom: Along Came A Spider" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="29da3b47-123b-4fc2-839a-578261c18900" />
+    </Book>
+    <Book Series="Venom: Along Came A Spider" Number="3" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="eef49a0e-053e-49b8-9852-dcb6c216f665" />
+    </Book>
+    <Book Series="Venom: Along Came A Spider" Number="4" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="06255718-6698-43a3-a993-2a2a7ae75ba0" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="aaed8601-99fc-4d94-a12e-a9aac7964d5f" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="408" Year="1996">
+      <Database Name="stump" Issue="8e1c4296-42a0-42e6-9d8f-e224f5111d32" />
+    </Book>
+    <Book Series="Spider-Man" Number="65" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="43fea529-6b04-4476-9d3a-62a1bad03d21" />
+    </Book>
+    <Book Series="Spider-Man Holiday Special" Number="1" Volume="1995" Year="1995">
+      <Database Name="stump" Issue="153e423a-7887-4790-875c-06ea589684f1" />
+    </Book>
+    <Book Series="Spider-Man: The Final Adventure" Number="1" Volume="1996" Year="1995">
+      <Database Name="stump" Issue="25094768-ce34-436a-b4db-aecc2b9af8a2" />
+    </Book>
+    <Book Series="Spider-Man: The Final Adventure" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="ca8e9a68-8de1-4fc2-9799-0f0a990cf89a" />
+    </Book>
+    <Book Series="Spider-Man: The Final Adventure" Number="3" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="a74662bf-c03c-4cd5-a4e6-619536087a60" />
+    </Book>
+    <Book Series="Fantastic Four 2099" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="56fdbbd1-22fc-4938-9128-e58779050bf2" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="40" Volume="1992" Year="1996">
+      <Database Name="stump" Issue="66e3d61a-fbf4-479e-ab99-ca55cb15069d" />
+    </Book>
+    <Book Series="Spider-Man Adventures" Number="15" Volume="1994" Year="1996">
+      <Database Name="stump" Issue="5d75f8fc-c3c9-44b2-ae17-d863fda2f757" />
+    </Book>
+    <Book Series="What If...?" Number="82" Volume="1989" Year="1996">
+      <Database Name="stump" Issue="a20ef882-2ebe-4b58-9051-857f4d1bc57d" />
+    </Book>
+    <Book Series="The New Warriors" Number="68" Volume="1990" Year="1996">
+      <Database Name="cv" Series="4407" Issue="105503" />
+    </Book>
+    <Book Series="Avengers: Timeslide" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="b64e69dc-bc36-43ac-aecb-eb35f4149d98" />
+    </Book>
+    <Book Series="Spider-Man: The Final Adventure" Number="4" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="c219e25e-5521-415b-8b2e-5a992aa71430" />
+    </Book>
+    <Book Series="Spider-Man Unlimited" Number="11" Volume="1993" Year="1996">
+      <Database Name="stump" Issue="b63a9a5b-ffb1-4345-9963-c92e3d8a614d" />
+    </Book>
+    <Book Series="Spider-Man Team-Up" Number="2" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="701a18d9-023c-4796-87e5-4f66f515c2db" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="231" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="85c68606-d12c-4c58-bb8a-3f2d0900a03d" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="2368e400-aa05-4668-9669-bcddafbe3398" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="409" Year="1996">
+      <Database Name="stump" Issue="d1ac6785-efb9-4b44-92a3-c58643e206b1" />
+    </Book>
+    <Book Series="Spider-Man" Number="66" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="c9be6736-77a8-42e9-9e4c-c6292aa56147" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="232" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="b2230bf4-c074-44e1-ac8a-df9eb9adf99c" />
+    </Book>
+    <Book Series="Doom 2099" Number="39" Volume="1993" Year="1996">
+      <Database Name="stump" Issue="1f741e76-19e1-4058-846f-43af8371fbf4" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="41" Volume="1992" Year="1996">
+      <Database Name="stump" Issue="bf56311a-8f16-4276-9ca4-b7810d850871" />
+    </Book>
+    <Book Series="The New Warriors" Number="69" Volume="1990" Year="1996">
+      <Database Name="cv" Series="4407" Issue="105504" />
+    </Book>
+    <Book Series="Marvel Versus DC/DC Versus Marvel" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="ec5b91b9-fc67-4ffc-bea2-ffd665a24cce" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="3" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="e29d9f53-a0b5-4270-8b9d-8930bde0c714" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="410" Year="1996">
+      <Database Name="stump" Issue="8cbba274-c6ed-4117-a912-8f70961fcbe7" />
+    </Book>
+    <Book Series="Spider-Man" Number="67" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="06c8c3e6-be23-4b21-b73e-cf9a94c1adde" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="233" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="1c696571-5751-4831-b388-5aaf45073739" />
+    </Book>
+    <Book Series="Fantastic Four 2099" Number="4" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="472b47b3-85be-4f31-8b5b-d902c5179576" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="42" Volume="1992" Year="1996">
+      <Database Name="stump" Issue="1719add7-85a2-4d12-9c5b-bd486c82bed1" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="55968c10-c784-4930-baea-b64d22dee61f" />
+    </Book>
+    <Book Series="The New Warriors" Number="70" Volume="1990" Year="1996">
+      <Database Name="cv" Series="4407" Issue="105505" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="4" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="45d46c91-5a41-434a-9a53-685347345f45" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="411" Year="1996">
+      <Database Name="stump" Issue="3f0448f9-f5e8-45ad-bdad-56c720a11e4e" />
+    </Book>
+    <Book Series="Spider-Man" Number="68" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="f665fc03-ecb1-4583-8223-ac36de6bb6ee" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="234" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="f5b464ef-b9cd-43b0-b36a-71b6613f6a25" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="5" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="0a7b0b8f-cd43-4de9-89fc-8637905c76f6" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="412" Year="1996">
+      <Database Name="stump" Issue="6f28ef0b-a8c2-4bd6-84ff-c906fd2263f9" />
+    </Book>
+    <Book Series="Spider-Man Unlimited" Number="12" Volume="1993" Year="1996">
+      <Database Name="stump" Issue="25e7862a-11dd-44ed-a693-ec3255264556" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="43" Volume="1992" Year="1996">
+      <Database Name="stump" Issue="83a8e9c6-b894-432e-ba2d-ebf17576f949" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="36a9e7bf-5fad-4048-81c3-0488155b9bcb" />
+    </Book>
+    <Book Series="The New Warriors" Number="71" Volume="1990" Year="1996">
+      <Database Name="cv" Series="4407" Issue="105506" />
+    </Book>
+    <Book Series="Venom: The Hunted" Number="1" Volume="1996" Year="1996">
+      <Database Name="cv" Series="9526" Issue="78428" />
+    </Book>
+    <Book Series="Spider-Man" Number="69" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="92f97a28-cc6b-4cc1-9116-9827d65c7003" />
+    </Book>
+    <Book Series="Spider-Man Team-Up" Number="3" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="bdb06cd7-3fc5-4c76-976b-6241083bd2a2" />
+    </Book>
+    <Book Series="Fantastic Four 2099" Number="6" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="e8e9f8b2-aa0d-4ca0-9804-615315285dad" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="44" Volume="1992" Year="1996">
+      <Database Name="stump" Issue="0ee1ed32-f6a9-467d-abbf-64e5cb78fef8" />
+    </Book>
+    <Book Series="Spider-Man: Legacy of Evil" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="82f93b48-988a-42b5-a632-80373086a7ac" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="3" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="74b55799-877e-43e0-8915-d0e27d62c713" />
+    </Book>
+    <Book Series="What If...?" Number="86" Volume="1989" Year="1996">
+      <Database Name="stump" Issue="046c8d86-194e-416a-a249-dbc58f26761e" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="6" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="558b8d12-4729-482f-a017-23589caaa572" />
+    </Book>
+    <Book Series="Spider-Man: Redemption" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="524f0b98-39c6-4cb1-a9ae-17f35129d461" />
+    </Book>
+    <Book Series="Spider-Man: Redemption" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="45454db5-0f51-482d-aded-42fa23e7fc9b" />
+    </Book>
+    <Book Series="Spider-Man: Redemption" Number="3" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="9b67848c-d7c9-40c5-aed6-4f487d693810" />
+    </Book>
+    <Book Series="Spider-Man: Redemption" Number="4" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="a9c6df73-c77e-4a20-ac0b-0b2e52123969" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="413" Year="1996">
+      <Database Name="stump" Issue="02bf33f4-6f46-41d6-8c47-36e3d8aed8b4" />
+    </Book>
+    <Book Series="Daredevil" Number="354" Volume="1964" Year="1996">
+      <Database Name="stump" Issue="d7b38572-297a-42ff-a21c-10bcbc6f55a9" />
+    </Book>
+    <Book Series="Spider-Man" Number="70" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="e42e4587-fa9a-492c-a6e7-7eebeef7d67b" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="235" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="8abf103a-434a-4a0b-bb10-fae8315aa2a6" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="236" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="e27bd299-34b8-4c48-82ef-2861a23220ab" />
+    </Book>
+    <Book Series="Backlash/Spider-Man" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="172a4f5f-b3da-4766-93f9-8bad8ed1795c" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="45" Volume="1992" Year="1996">
+      <Database Name="stump" Issue="1ce02aa8-cc10-42d7-9348-48b3d0b9690e" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="4" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="df2b7921-965a-446e-bdd8-c1e7c475ebe3" />
+    </Book>
+    <Book Series="The Avengers" Number="400" Volume="1963" Year="1996">
+      <Database Name="stump" Issue="5b616c9d-ad87-4fcc-b284-b1d74e1f4b57" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="7" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="26725f57-bf58-41c3-9243-6cecf0de3f5a" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="414" Year="1996">
+      <Database Name="stump" Issue="397e1dff-10ae-4feb-bbeb-cd5823c9094a" />
+    </Book>
+    <Book Series="Spider-Man" Number="71" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="cde552b6-5229-4804-b5fb-4294072df652" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="237" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="ec3ca0bf-6bac-4c28-8997-075496e24f95" />
+    </Book>
+    <Book Series="Spider-Man Unlimited" Number="13" Volume="1993" Year="1996">
+      <Database Name="stump" Issue="4f276370-329e-4dbf-bcaa-faedae9dc2b0" />
+    </Book>
+    <Book Series="Spider-Man Team-Up" Number="4" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="817b7525-7d2d-4ed2-b2b8-7247ca81ccc0" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="8" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="cb4c0049-813b-46dd-b530-d334f99f4703" />
+    </Book>
+    <Book Series="The Uncanny X-Men" Number="322" Volume="1981" Year="1995">
+      <Database Name="stump" Issue="73813aa5-8a5b-47ec-9648-3c4875ba40c3" />
+    </Book>
+    <Book Series="X-Men" Number="53" Volume="1991" Year="1996">
+      <Database Name="stump" Issue="2b5a0372-95ac-421d-85b2-521ad43358dc" />
+    </Book>
+    <Book Series="The Uncanny X-Men" Number="334" Volume="1981" Year="1996">
+      <Database Name="stump" Issue="02ad0212-da50-4b1c-a95c-28661dddcd6e" />
+    </Book>
+    <Book Series="X-Men" Number="54" Volume="1991" Year="1996">
+      <Database Name="stump" Issue="c741fca8-6b8f-4971-acc4-a638f77fad66" />
+    </Book>
+    <Book Series="X-Men: Prelude to Onslaught" Number="1" Volume="2010" Year="2010">
+      <Database Name="cv" Issue="247806" Series="37176" />
+    </Book>
+    <Book Series="The Uncanny X-Men" Number="335" Volume="1981" Year="1996">
+      <Database Name="stump" Issue="95f0a7cf-9855-4538-8e6c-1a15aa661411" />
+    </Book>
+    <Book Series="X-Man" Number="18" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="29e65cd5-fb53-4f65-a4e2-6d1c38f505ef" />
+    </Book>
+    <Book Series="Cable" Number="34" Volume="1993" Year="1996">
+      <Database Name="stump" Issue="6cc73ff9-c988-405a-8908-b645996cfadc" />
+    </Book>
+    <Book Series="Fantastic Four" Number="415" Volume="1961" Year="1996">
+      <Database Name="stump" Issue="4c9dd1ca-0c58-4827-80b5-18dcd4144f76" />
+    </Book>
+    <Book Series="The Avengers" Number="401" Volume="1963" Year="1996">
+      <Database Name="stump" Issue="22760f98-e9fd-4cf5-a286-fc1f8743e2a3" />
+    </Book>
+    <Book Series="X-Men" Number="55" Volume="1991" Year="1996">
+      <Database Name="stump" Issue="fd233acb-2781-448e-a5a3-1b25ada1f528" />
+    </Book>
+    <Book Series="Fantastic Four" Number="416" Volume="1961" Year="1996">
+      <Database Name="stump" Issue="089c26d3-f0e3-4e36-aaf1-c0d53c83783a" />
+    </Book>
+    <Book Series="The Uncanny X-Men" Number="336" Volume="1981" Year="1996">
+      <Database Name="stump" Issue="17f2e393-ed39-4819-bef1-081bfcb7d4ae" />
+    </Book>
+    <Book Series="Cable" Number="35" Volume="1993" Year="1996">
+      <Database Name="stump" Issue="f3649308-aab7-4503-b2ec-913960639422" />
+    </Book>
+    <Book Series="X-Man" Number="19" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="dbbdb348-3964-49ce-8303-6b6dce2e06b7" />
+    </Book>
+    <Book Series="X-Men" Number="56" Volume="1991" Year="1996">
+      <Database Name="stump" Issue="b49c3280-9de7-4800-a6ef-e11396f74d13" />
+    </Book>
+    <Book Series="Excalibur" Number="100" Volume="1988" Year="1996">
+      <Database Name="stump" Issue="8e35db08-988e-4972-b08b-3811e076d0c2" />
+    </Book>
+    <Book Series="Generation X" Number="18" Volume="1994" Year="1996">
+      <Database Name="stump" Issue="8b8bd569-f847-4a59-89fa-50f72c4dd893" />
+    </Book>
+    <Book Series="Fantastic Four 2099" Number="8" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="8a6246ca-8aa4-45c1-a562-f4cd9fd12449" />
+    </Book>
+    <Book Series="Spider-Man 2099" Number="46" Volume="1992" Year="1996">
+      <Database Name="stump" Issue="c556b0c9-39e9-46a0-994a-5df0ab8e8d6b" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="5" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="aef1f35d-6a92-4e59-8faf-0b80f7c227db" />
+    </Book>
+    <Book Series="What If...?" Number="88" Volume="1989" Year="1996">
+      <Database Name="stump" Issue="ca2d19b5-0c54-4734-ab5f-4350cd8800fb" />
+    </Book>
+    <Book Series="The Incredible Hulk" Number="444" Volume="1968" Year="1996">
+      <Database Name="stump" Issue="1b4d6a02-2bf3-47b1-8498-0252463d8a21" />
+    </Book>
+    <Book Series="Wolverine" Number="104" Volume="1988" Year="1996">
+      <Database Name="stump" Issue="1d3522f8-345f-4ec7-8349-563912c77821" />
+    </Book>
+    <Book Series="X-Factor" Number="125" Volume="1986" Year="1996">
+      <Database Name="stump" Issue="c306d5d1-e890-48b2-8ddf-ce05e98469cb" />
+    </Book>
+    <Book Series="X-Force" Number="57" Volume="1991" Year="1996">
+      <Database Name="stump" Issue="f7c989d5-4384-42e5-8d92-3b1d2871b414" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="415" Volume="1963" Year="1996">
+      <Database Name="stump" Issue="951dca02-cde3-42ab-9da8-ddac592b7356" />
+    </Book>
+    <Book Series="2099: World of Tomorrow" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="c3400a87-7e14-42c3-b0dc-1c89cdd03269" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="6" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="f9edb087-9fa9-4ee1-95f1-33814b2a7fb3" />
+    </Book>
+    <Book Series="The Avengers" Number="402" Volume="1963" Year="1996">
+      <Database Name="stump" Issue="c692e51e-fcc5-4474-a930-7777ee315d7b" />
+    </Book>
+    <Book Series="Green Goblin" Number="12" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="2ebdce52-acfc-43d5-a25f-df98613456ee" />
+    </Book>
+    <Book Series="X-Men Unlimited" Number="12" Volume="1993" Year="1996">
+      <Database Name="stump" Issue="cd8f4fd3-04c4-4468-9ce7-cea16da284bb" />
+    </Book>
+    <Book Series="The Incredible Hulk" Number="445" Volume="1968" Year="1996">
+      <Database Name="stump" Issue="adb13ab8-7803-4e52-8e33-32e89465eba8" />
+    </Book>
+    <Book Series="Iron Man" Number="332" Volume="1968" Year="1996">
+      <Database Name="stump" Issue="c8b0e00b-10a5-4152-b29f-5456845f8321" />
+    </Book>
+    <Book Series="The Punisher" Number="11" Volume="1987" Year="1988">
+      <Database Name="stump" Issue="de65238c-5020-4b0c-82bd-f79c12f06eea" />
+    </Book>
+    <Book Series="Spider-Man" Number="72" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="15351e65-19ef-49e3-ba58-540f5ec06941" />
+    </Book>
+    <Book Series="Wolverine" Number="105" Volume="1988" Year="1996">
+      <Database Name="stump" Issue="88ab9e02-f91e-4dcd-8320-6b3fa208bb6f" />
+    </Book>
+    <Book Series="X-Factor" Number="126" Volume="1986" Year="1996">
+      <Database Name="stump" Issue="3ccdd46f-a387-45c6-835c-d65b45f8f21f" />
+    </Book>
+    <Book Series="X-Force" Number="58" Volume="1991" Year="1996">
+      <Database Name="stump" Issue="5506c6df-dc02-4ad6-8df0-24dd34078cfe" />
+    </Book>
+    <Book Series="DC vs. Marvel" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="bcc8fce0-a800-4cd2-92d9-9080a9f41d73" />
+    </Book>
+    <Book Series="Onslaught: Marvel Universe" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="d6523b4a-d24f-4d95-b40c-6e527c1bd77e" />
+    </Book>
+    <Book Series="The Uncanny X-Men" Number="337" Volume="1981" Year="1996">
+      <Database Name="stump" Issue="2cfbdbab-ccc2-43a3-b08d-41a1c49f3438" />
+    </Book>
+    <Book Series="X-Men" Number="57" Volume="1991" Year="1996">
+      <Database Name="stump" Issue="4e917122-2256-45ed-9cf6-fd09aae19992" />
+    </Book>
+    <Book Series="Excalibur" Number="101" Volume="1988" Year="1996">
+      <Database Name="stump" Issue="0161b4e5-2b51-4a71-ade1-157e676b38cf" />
+    </Book>
+    <Book Series="Onslaught: Epilogue" Number="1" Volume="1997" Year="1997">
+      <Database Name="stump" Issue="24c3c0f5-6caa-4904-848e-a3d9a7afcbc1" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="9" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="8f3953f9-7768-4504-8096-e148f24b7255" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="10" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="7d9982b5-8f81-46c6-8c10-d5da05b0fb3d" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="416" Year="1996">
+      <Database Name="stump" Issue="1eb7c64d-0f17-45ce-8700-2dec479028ac" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="238" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="55584b88-d7ec-4cfb-8e65-9f59c65f2411" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="239" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="2f9e9c09-f420-42bc-be7c-838b689436ee" />
+    </Book>
+    <Book Series="The Amazing Spider-Man '96" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="8304c8fb-8e0d-402d-a53a-1593c0ea0bd9" />
+    </Book>
+    <Book Series="Spider-Man" Number="73" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="543f0f9d-07da-4dc2-ac81-cade34cb1a7e" />
+    </Book>
+    <Book Series="2099: World of Tomorrow" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="769b1dd4-792b-43d4-8d30-38191b34544a" />
+    </Book>
+    <Book Series="Backlash/Spider-Man" Number="2" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="faf90bdd-8596-4c81-9472-85a1dc91c045" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="7" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="a6cdf751-f79c-49f2-8806-8fd7c3520d92" />
+    </Book>
+    <Book Series="Green Goblin" Number="13" Volume="1995" Year="1996">
+      <Database Name="cv" Series="18471" Issue="109329" />
+    </Book>
+    <Book Series="Spider-Man" Number="74" Volume="1990" Year="1996">
+      <Database Name="stump" Issue="1688328e-f4e0-4730-b1f9-648125d57f88" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="417" Year="1996">
+      <Database Name="stump" Issue="437f7ca4-31a4-457c-a0a0-fe96963ce72e" />
+    </Book>
+    <Book Series="Spider-Man Unlimited" Number="14" Volume="1993" Year="1996">
+      <Database Name="stump" Issue="a8a7de39-2154-4fd4-8c06-1a1c412eb329" />
+    </Book>
+    <Book Series="Spider-Man Team-Up" Number="5" Volume="1995" Year="1996">
+      <Database Name="stump" Issue="30dc4de1-05cf-4477-aa8d-8fe84ee7082e" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="240" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="98ad2caf-8556-462d-a6c2-bb0930e62784" />
+    </Book>
+    <Book Series="2099: World of Tomorrow" Number="3" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="4c92f576-bbe6-460f-99f0-f9bf1fbd2c05" />
+    </Book>
+    <Book Series="Sensational Spider-Man '96" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="99fea267-6212-4db1-9256-b293ad8b81d7" />
+    </Book>
+    <Book Series="Spider-Man/Gen 13" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="a522eee2-009f-433f-89dd-c0be69d03805" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="8" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="d79b5bd1-6ad9-4e99-b064-27c3ba1b7d6a" />
+    </Book>
+    <Book Series="The Sensational Spider-Man" Number="11" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="f73ddf01-a58e-4a49-879c-85ad72fab319" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="418" Year="1996">
+      <Database Name="stump" Issue="f5d3ff61-2b8b-42dd-a9c9-2d0f9af8868d" />
+    </Book>
+    <Book Series="Spider-Man" Number="75" Volume="1" Year="1996">
+      <Database Name="stump" Issue="9cf5f3be-77e9-4607-95c0-5e2bbf201656" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="241" Volume="1976" Year="1996">
+      <Database Name="stump" Issue="0be00583-962f-4c07-b776-634c6a617403" />
+    </Book>
+    <Book Series="2099: World of Tomorrow" Number="4" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="dfad3be2-b326-4d5c-b36f-48a1f001e312" />
+    </Book>
+    <Book Series="The Adventures of Spider-Man" Number="9" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="ea473a1d-e53e-4b0a-9f56-96a43a93a3b8" />
+    </Book>
+    <Book Series="The Uncanny X-Men" Number="339" Volume="1981" Year="1996">
+      <Database Name="stump" Issue="1ba4029d-fc59-4cc6-a1ea-9d09f17798c7" />
+    </Book>
+    <Book Series="Daily Bugle" Number="1" Volume="1996" Year="1996">
+      <Database Name="stump" Issue="901637a4-92a2-40d1-9542-84fee946d289" />
+    </Book>
+    <Book Series="Osborn Journals" Number="1" Volume="1996" Year="1997">
+      <Database Name="stump" Issue="83367a3d-7fa8-4376-b65f-b35fcafa6502" />
+    </Book>
+    <Book Series="Spider-Man: Dead Man's Hand" Number="1" Volume="1997" Year="1997">
+      <Database Name="stump" Issue="523330a5-7b4e-4bd0-8db9-087e0e27302c" />
+    </Book>
+  </Books>
+  <Matchers />
+</ReadingList>
