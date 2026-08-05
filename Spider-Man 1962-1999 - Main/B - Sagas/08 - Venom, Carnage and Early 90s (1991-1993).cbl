@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - 08 - Venom, Carnage and Early 90s (1991-1993)</Name>
+  <Name>8. Spider-Man (Main) - Venom, Carnage and Early 90s (1991-1993)</Name>
   <Books>
     <Book Series="The Spectacular Spider-Man" Number="172" Volume="1976" Year="1991">
       <Database Name="stump" Issue="30447b92-0f5e-4aa7-b498-4c9834ded675" />

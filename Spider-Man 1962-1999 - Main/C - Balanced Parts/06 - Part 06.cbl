@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - Part 06</Name>
+  <Name>6. Spider-Man (Main)</Name>
   <Books>
     <Book Series="Marc Spector: Moon Knight" Number="20" Volume="1989" Year="1990">
       <Database Name="stump" Issue="6be20dc8-1eb1-44b0-85e8-d02a99d47dfe" />

@@ -1,33 +1,24 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - Part 04</Name>
+  <Name>4. Spider-Man (Main)</Name>
   <Books>
-    <Book Series="The Spectacular Spider-Man" Number="81" Volume="1976" Year="1983">
-      <Database Name="stump" Issue="f3aaa26d-0eb9-4fda-97ae-06e5d295d8fe" />
+    <Book Series="The Avengers" Number="235" Volume="1963" Year="1983">
+      <Database Name="stump" Issue="47665d53-b6af-4143-bb77-db6a1b7f6bf3" />
     </Book>
     <Book Series="Marvel Team-Up" Number="132" Volume="1972" Year="1983">
       <Database Name="stump" Issue="6c9add12-be0e-4491-9fd0-719fccfd8c01" />
     </Book>
-    <Book Series="The Avengers" Number="235" Volume="1963" Year="1983">
-      <Database Name="stump" Issue="47665d53-b6af-4143-bb77-db6a1b7f6bf3" />
-    </Book>
-    <Book Series="The Spectacular Spider-Man" Number="82" Volume="1976" Year="1983">
-      <Database Name="stump" Issue="8a524782-40c1-454d-88d0-143b002b9b01" />
-    </Book>
-    <Book Series="The Amazing Spider-Man" Number="244" Volume="1963" Year="1983">
-      <Database Name="stump" Issue="5fd76a23-7e96-4c1e-a8b5-90566490c6b1" />
+    <Book Series="The Spectacular Spider-Man" Number="81" Volume="1976" Year="1983">
+      <Database Name="stump" Issue="f3aaa26d-0eb9-4fda-97ae-06e5d295d8fe" />
     </Book>
     <Book Series="Marvel Team-Up" Number="133" Volume="1972" Year="1983">
       <Database Name="stump" Issue="8cadac45-576c-4064-88bb-145abeaa7361" />
     </Book>
-    <Book Series="The Amazing Spider-Man" Number="245" Volume="1963" Year="1983">
-      <Database Name="stump" Issue="a19efcfd-51d5-46a7-98ce-6d2062bfc76d" />
+    <Book Series="The Amazing Spider-Man" Number="244" Volume="1963" Year="1983">
+      <Database Name="stump" Issue="5fd76a23-7e96-4c1e-a8b5-90566490c6b1" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="83" Volume="1976" Year="1983">
-      <Database Name="stump" Issue="cb071ab3-6997-405e-8704-904f9043e73a" />
-    </Book>
-    <Book Series="The Avengers" Number="236" Volume="1963" Year="1983">
-      <Database Name="stump" Issue="8a586e1c-6ed9-4b7a-9955-4b628c0715ea" />
+    <Book Series="The Spectacular Spider-Man" Number="82" Volume="1976" Year="1983">
+      <Database Name="stump" Issue="8a524782-40c1-454d-88d0-143b002b9b01" />
     </Book>
     <Book Series="Marvel Team-Up Annual" Number="6" Volume="1976" Year="1983">
       <Database Name="stump" Issue="f51810c9-257d-418e-8ef3-33bdad58f052" />
@@ -35,35 +26,44 @@
     <Book Series="Marvel Team-Up" Number="134" Volume="1972" Year="1983">
       <Database Name="stump" Issue="05dd2b4d-1aa9-4b8f-a55f-0d92403df14b" />
     </Book>
+    <Book Series="The Avengers" Number="236" Volume="1963" Year="1983">
+      <Database Name="stump" Issue="8a586e1c-6ed9-4b7a-9955-4b628c0715ea" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="245" Volume="1963" Year="1983">
+      <Database Name="stump" Issue="a19efcfd-51d5-46a7-98ce-6d2062bfc76d" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="83" Volume="1976" Year="1983">
+      <Database Name="stump" Issue="cb071ab3-6997-405e-8704-904f9043e73a" />
+    </Book>
     <Book Series="The Amazing Spider-Man" Number="246" Volume="1963" Year="1983">
       <Database Name="stump" Issue="2f3dacff-ca89-416b-ab4c-f42006f3d781" />
     </Book>
     <Book Series="The Avengers" Number="237" Volume="1963" Year="1983">
       <Database Name="stump" Issue="d9d3eca4-5928-4d9b-a345-58a244730c16" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="84" Volume="1976" Year="1983">
-      <Database Name="stump" Issue="e1a94c44-5daa-46f1-a592-6c0ba33536d7" />
-    </Book>
     <Book Series="Marvel Team-Up" Number="135" Volume="1972" Year="1983">
       <Database Name="stump" Issue="aa6ab5a0-71ad-416b-b10f-8f44bd00338d" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="84" Volume="1976" Year="1983">
+      <Database Name="stump" Issue="e1a94c44-5daa-46f1-a592-6c0ba33536d7" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="247" Volume="1963" Year="1983">
       <Database Name="stump" Issue="56b42c8b-7830-40cb-822e-1a9b485a6701" />
     </Book>
-    <Book Series="The Amazing Spider-Man Annual" Number="17" Year="1983">
-      <Database Name="stump" Issue="b56314d2-e11f-4f28-a088-a808cc6d910c" />
-    </Book>
     <Book Series="The Spectacular Spider-Man" Number="85" Volume="1976" Year="1983">
       <Database Name="stump" Issue="47d5df0e-b1c8-47c9-a18a-da98f5514308" />
+    </Book>
+    <Book Series="The Amazing Spider-Man Annual" Number="17" Year="1983">
+      <Database Name="stump" Issue="b56314d2-e11f-4f28-a088-a808cc6d910c" />
     </Book>
     <Book Series="Marvel Team-Up" Number="136" Volume="1972" Year="1983">
       <Database Name="stump" Issue="b50a5157-63a1-496e-9186-af5ae36d4ae8" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="86" Volume="1976" Year="1984">
-      <Database Name="stump" Issue="39bde850-692d-498e-9fac-71142b7997f0" />
-    </Book>
     <Book Series="Marvel Team-Up" Number="137" Volume="1972" Year="1984">
       <Database Name="stump" Issue="3f67cb67-f591-45a1-a50d-fb159f84c804" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="86" Volume="1976" Year="1984">
+      <Database Name="stump" Issue="39bde850-692d-498e-9fac-71142b7997f0" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="248" Year="1984">
       <Database Name="stump" Issue="a5451d07-af01-455d-a07d-f92427e161aa" />
@@ -71,29 +71,29 @@
     <Book Series="The Amazing Spider-Man" Number="249" Volume="1963" Year="1984">
       <Database Name="stump" Issue="e6ef81da-1f56-4629-be4e-381502530bcd" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="87" Volume="1976" Year="1984">
-      <Database Name="stump" Issue="c54cf4db-bc13-429a-b50b-382ea3b69dbd" />
-    </Book>
     <Book Series="Marvel Team-Up" Number="138" Volume="1972" Year="1984">
       <Database Name="stump" Issue="50ec2db0-e5c8-4116-834d-8e33b0fd428e" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="87" Volume="1976" Year="1984">
+      <Database Name="stump" Issue="c54cf4db-bc13-429a-b50b-382ea3b69dbd" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="250" Volume="1963" Year="1984">
       <Database Name="stump" Issue="a72eb675-cd02-420f-bc92-47586a38ec33" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="88" Volume="1976" Year="1984">
-      <Database Name="stump" Issue="8b8f839a-6499-4b94-95e5-ab5508055622" />
-    </Book>
     <Book Series="Marvel Team-Up" Number="139" Volume="1972" Year="1984">
       <Database Name="stump" Issue="2aa55c52-7e3d-4d94-9270-da320b89eace" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="88" Volume="1976" Year="1984">
+      <Database Name="stump" Issue="8b8f839a-6499-4b94-95e5-ab5508055622" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="251" Volume="1963" Year="1984">
       <Database Name="stump" Issue="87aa47ce-d107-41fb-a580-69590000e3a8" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="89" Volume="1976" Year="1984">
-      <Database Name="stump" Issue="f9e1ad02-7acc-4185-abaf-34129be19831" />
-    </Book>
     <Book Series="Marvel Team-Up" Number="140" Volume="1972" Year="1984">
       <Database Name="stump" Issue="bbbfc8b6-c091-45dd-94fe-587dfa50973d" />
+    </Book>
+    <Book Series="The Spectacular Spider-Man" Number="89" Volume="1976" Year="1984">
+      <Database Name="stump" Issue="f9e1ad02-7acc-4185-abaf-34129be19831" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="252" Year="1984">
       <Database Name="stump" Issue="705c53db-c2fb-4779-b11c-1fe77fb82495" />
@@ -101,14 +101,14 @@
     <Book Series="Marvel Super Heroes Secret Wars" Number="1" Volume="1984" Year="1984">
       <Database Name="stump" Issue="46865276-bb03-4f06-84de-27256ed375b2" />
     </Book>
-    <Book Series="Marvel Team-Up" Number="141" Volume="1972" Year="1984">
-      <Database Name="stump" Issue="688bdadd-6e54-401b-b729-b3f8809178ed" />
-    </Book>
     <Book Series="The Spectacular Spider-Man" Number="90" Volume="1976" Year="1984">
       <Database Name="stump" Issue="4887aecf-3f04-4a4f-a61d-5da73ead16fa" />
     </Book>
-    <Book Series="The Amazing Spider-Man" Number="253" Year="1984">
-      <Database Name="stump" Issue="240a7c14-419c-4889-b6ad-0f2643f92367" />
+    <Book Series="Marvel Team-Up" Number="141" Volume="1972" Year="1984">
+      <Database Name="stump" Issue="688bdadd-6e54-401b-b729-b3f8809178ed" />
+    </Book>
+    <Book Series="Marvel Super Heroes Secret Wars" Number="3" Volume="1984" Year="1984">
+      <Database Name="stump" Issue="30a3ee51-644e-4f63-ad68-2331292c833a" />
     </Book>
     <Book Series="Marvel Super Heroes Secret Wars" Number="2" Volume="1984" Year="1984">
       <Database Name="stump" Issue="a709c6c8-17c1-46a0-b55e-1e06bfa6cca2" />
@@ -122,8 +122,8 @@
     <Book Series="The Amazing Spider-Man" Number="254" Year="1984">
       <Database Name="stump" Issue="ae53b069-9797-4643-b6ad-bf501228f1de" />
     </Book>
-    <Book Series="Marvel Super Heroes Secret Wars" Number="3" Volume="1984" Year="1984">
-      <Database Name="stump" Issue="30a3ee51-644e-4f63-ad68-2331292c833a" />
+    <Book Series="The Amazing Spider-Man" Number="253" Year="1984">
+      <Database Name="stump" Issue="240a7c14-419c-4889-b6ad-0f2643f92367" />
     </Book>
     <Book Series="The Spectacular Spider-Man" Number="92" Volume="1976" Year="1984">
       <Database Name="stump" Issue="a0df5122-57af-4d87-a24a-255438ed2c68" />
@@ -188,8 +188,8 @@
     <Book Series="The Spectacular Spider-Man" Number="97" Volume="1976" Year="1984">
       <Database Name="stump" Issue="3b993e14-8769-4d39-a9f1-f9303c23d36c" />
     </Book>
-    <Book Series="The Amazing Spider-Man Annual" Number="18" Volume="1964" Year="1984">
-      <Database Name="stump" Issue="1440cd4e-a53e-4a24-af88-1d2c947a57f3" />
+    <Book Series="Marvel Team-Up" Number="148" Volume="1972" Year="1984">
+      <Database Name="stump" Issue="d761922a-d926-46f3-82ca-03af8049333f" />
     </Book>
     <Book Series="Marvel Super Heroes Secret Wars" Number="8" Volume="1984" Year="1984">
       <Database Name="stump" Issue="c435ae84-dba2-4ad1-92d5-18071e22919f" />
@@ -197,8 +197,8 @@
     <Book Series="The Amazing Spider-Man" Number="259" Year="1984">
       <Database Name="stump" Issue="505231f2-710d-4c66-85e5-1ead724f5526" />
     </Book>
-    <Book Series="Marvel Team-Up" Number="148" Volume="1972" Year="1984">
-      <Database Name="stump" Issue="d761922a-d926-46f3-82ca-03af8049333f" />
+    <Book Series="The Amazing Spider-Man Annual" Number="18" Volume="1964" Year="1984">
+      <Database Name="stump" Issue="1440cd4e-a53e-4a24-af88-1d2c947a57f3" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="260" Year="1985">
       <Database Name="stump" Issue="6493d59f-3a3a-4221-bb00-a440418d1dc5" />
@@ -350,26 +350,26 @@
     <Book Series="Web of Spider-Man" Number="10" Volume="1985" Year="1986">
       <Database Name="stump" Issue="5ba64ede-2e8a-4b1d-befb-5b120e9501f2" />
     </Book>
-    <Book Series="Secret Wars II" Number="7" Volume="1985" Year="1986">
-      <Database Name="stump" Issue="3b237dfc-90d1-40ad-a217-ae2a316faebe" />
+    <Book Series="The Spectacular Spider-Man" Number="110" Volume="1976" Year="1986">
+      <Database Name="stump" Issue="ccf5f435-6670-4f64-a0aa-40f7fe596750" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="272" Year="1986">
       <Database Name="stump" Issue="22191e9e-82fc-4f95-814c-223f7db3fda4" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="110" Volume="1976" Year="1986">
-      <Database Name="stump" Issue="ccf5f435-6670-4f64-a0aa-40f7fe596750" />
+    <Book Series="Secret Wars II" Number="7" Volume="1985" Year="1986">
+      <Database Name="stump" Issue="3b237dfc-90d1-40ad-a217-ae2a316faebe" />
     </Book>
     <Book Series="Web of Spider-Man" Number="11" Volume="1985" Year="1986">
       <Database Name="stump" Issue="b51515bc-0e2f-4502-9da9-2ba204949338" />
     </Book>
-    <Book Series="Secret Wars II" Number="8" Volume="1985" Year="1986">
-      <Database Name="stump" Issue="b81808e2-9e5c-4464-a979-bd4623296208" />
+    <Book Series="The Spectacular Spider-Man" Number="111" Volume="1976" Year="1986">
+      <Database Name="stump" Issue="ab4a9f29-57cd-4704-ab59-9da6d60fe80e" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="273" Year="1986">
       <Database Name="stump" Issue="4532cd39-91c7-4c12-8b98-1afa1571fdca" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="111" Volume="1976" Year="1986">
-      <Database Name="stump" Issue="ab4a9f29-57cd-4704-ab59-9da6d60fe80e" />
+    <Book Series="Secret Wars II" Number="8" Volume="1985" Year="1986">
+      <Database Name="stump" Issue="b81808e2-9e5c-4464-a979-bd4623296208" />
     </Book>
     <Book Series="Web of Spider-Man" Number="12" Volume="1985" Year="1986">
       <Database Name="stump" Issue="028fd861-22fa-4a75-930f-7ff5d81f7bc6" />

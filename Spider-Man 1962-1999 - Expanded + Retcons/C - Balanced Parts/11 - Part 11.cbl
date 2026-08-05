@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man 1962-1999 - Expanded + Retcons - 11 - Part 11</Name>
+  <Name>11. Spider-Man (Expanded+Retcons)</Name>
   <Books>
     <Book Series="Lethal Foes of Spider-Man" Number="1" Volume="1993" Year="1993">
       <Database Name="cv" Series="5024" Issue="94943" />

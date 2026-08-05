@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - 03 - Conway and Wein Years (1973-1977)</Name>
+  <Name>3. Spider-Man (Main) - Conway and Wein Years (1973-1977)</Name>
   <Books>
     <Book Series="The Amazing Spider-Man" Number="116" Year="1973">
       <Database Name="stump" Issue="4fe05469-27fb-43eb-81d4-200c8e3b9b5f" />
@@ -275,8 +275,8 @@
     <Book Series="The Amazing Spider-Man" Number="160" Volume="1963" Year="1976">
       <Database Name="stump" Issue="d01d9a2e-ea36-4a1c-a30b-bd55d9095546" />
     </Book>
-    <Book Series="Marvel Team-Up" Number="49" Volume="1972" Year="1976">
-      <Database Name="stump" Issue="0744fa5c-0e00-4712-9d45-4e6e793e6846" />
+    <Book Series="The Amazing Spider-Man Annual" Number="10" Volume="1964" Year="1976">
+      <Database Name="stump" Issue="18e6bda6-6600-40ac-841e-512ad323645a" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="161" Volume="1963" Year="1976">
       <Database Name="stump" Issue="c1fdd7b1-ee46-4ab8-9ef3-19946579fb14" />
@@ -284,8 +284,8 @@
     <Book Series="Marvel Team-Up" Number="50" Volume="1972" Year="1976">
       <Database Name="stump" Issue="8c10185f-75a8-4c77-86e3-f01d3220bcee" />
     </Book>
-    <Book Series="The Amazing Spider-Man Annual" Number="10" Volume="1964" Year="1976">
-      <Database Name="stump" Issue="18e6bda6-6600-40ac-841e-512ad323645a" />
+    <Book Series="Marvel Team-Up" Number="49" Volume="1972" Year="1976">
+      <Database Name="stump" Issue="0744fa5c-0e00-4712-9d45-4e6e793e6846" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="162" Volume="1963" Year="1976">
       <Database Name="stump" Issue="22db69ad-c723-4e78-90eb-1f14fc623b7a" />
@@ -320,11 +320,11 @@
     <Book Series="The Amazing Spider-Man" Number="165" Volume="1963" Year="1977">
       <Database Name="stump" Issue="64e5945e-55e0-4490-b50d-fc27b9b5e03c" />
     </Book>
-    <Book Series="Marvel Team-Up" Number="54" Volume="1972" Year="1977">
-      <Database Name="stump" Issue="4dde82a5-c696-45a6-8d62-f968aa8ec66f" />
-    </Book>
     <Book Series="The Spectacular Spider-Man" Number="3" Volume="1976" Year="1977">
       <Database Name="stump" Issue="2717a028-3843-42fa-80f4-cbe652e01e0c" />
+    </Book>
+    <Book Series="Marvel Team-Up" Number="54" Volume="1972" Year="1977">
+      <Database Name="stump" Issue="4dde82a5-c696-45a6-8d62-f968aa8ec66f" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="166" Volume="1963" Year="1977">
       <Database Name="stump" Issue="a35785d8-f2dc-4843-8816-4aef4c07c1e6" />
@@ -386,14 +386,14 @@
     <Book Series="The Spectacular Spider-Man" Number="9" Volume="1976" Year="1977">
       <Database Name="stump" Issue="bf8bbaf0-fba8-4075-8c73-2c7699b94c54" />
     </Book>
-    <Book Series="The Amazing Spider-Man Annual" Number="11" Volume="1964" Year="1977">
-      <Database Name="stump" Issue="cf167fbf-2b21-4b1c-a642-9a033a4cc930" />
-    </Book>
     <Book Series="Marvel Team-Up" Number="61" Volume="1972" Year="1977">
       <Database Name="stump" Issue="597d6a65-a8bc-4168-92d3-6df60488287c" />
     </Book>
     <Book Series="The Spectacular Spider-Man" Number="10" Volume="1976" Year="1977">
       <Database Name="stump" Issue="523253f5-500f-441e-a849-245c0bc9e041" />
+    </Book>
+    <Book Series="The Amazing Spider-Man Annual" Number="11" Volume="1964" Year="1977">
+      <Database Name="stump" Issue="cf167fbf-2b21-4b1c-a642-9a033a4cc930" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="172" Year="1977">
       <Database Name="stump" Issue="775c789d-714d-4755-ab76-8dba6a722829" />

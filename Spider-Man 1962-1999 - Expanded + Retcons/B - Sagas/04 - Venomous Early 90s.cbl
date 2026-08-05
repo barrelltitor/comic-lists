@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man 1962-1999 - Expanded + Retcons - 04 - Venomous Early 90s</Name>
+  <Name>4. Spider-Man (Expanded+Retcons) - Venomous Early 90s</Name>
   <Books>
     <Book Series="The Amazing Spider-Man" Number="296" Year="1988">
       <Database Name="stump" Issue="07bd473c-f054-4f6e-97df-641cf565a98a" />

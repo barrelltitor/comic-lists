@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main + Retcons - 06 - Clone Saga</Name>
+  <Name>6. Spider-Man (Main+Retcons) - Clone Saga</Name>
   <Books>
     <Book Series="Spider-Man: The Lost Years" Number="0" Volume="1995" Year="1996">
       <Database Name="stump" Issue="9354fa04-3d83-4d63-af9f-01d046baa13f" />

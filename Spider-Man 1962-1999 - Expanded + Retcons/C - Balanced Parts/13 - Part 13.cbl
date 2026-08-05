@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man 1962-1999 - Expanded + Retcons - 13 - Part 13</Name>
+  <Name>13. Spider-Man (Expanded+Retcons)</Name>
   <Books>
     <Book Series="Spider-Man: Redemption" Number="2" Volume="1996" Year="1996">
       <Database Name="stump" Issue="45454db5-0f51-482d-aded-42fa23e7fc9b" />

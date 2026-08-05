@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - Part 09</Name>
+  <Name>9. Spider-Man (Main)</Name>
   <Books>
     <Book Series="The Amazing Spider-Man" Number="423" Year="1997">
       <Database Name="stump" Issue="27c920ba-e8e6-4c46-b187-a87c93bef1f2" />

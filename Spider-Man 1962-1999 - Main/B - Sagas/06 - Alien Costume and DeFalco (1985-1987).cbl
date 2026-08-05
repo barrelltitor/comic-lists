@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - 06 - Alien Costume and DeFalco (1985-1987)</Name>
+  <Name>6. Spider-Man (Main) - Alien Costume and DeFalco (1985-1987)</Name>
   <Books>
     <Book Series="The Amazing Spider-Man" Number="260" Year="1985">
       <Database Name="stump" Issue="6493d59f-3a3a-4221-bb00-a440418d1dc5" />
@@ -152,26 +152,26 @@
     <Book Series="Web of Spider-Man" Number="10" Volume="1985" Year="1986">
       <Database Name="stump" Issue="5ba64ede-2e8a-4b1d-befb-5b120e9501f2" />
     </Book>
-    <Book Series="Secret Wars II" Number="7" Volume="1985" Year="1986">
-      <Database Name="stump" Issue="3b237dfc-90d1-40ad-a217-ae2a316faebe" />
+    <Book Series="The Spectacular Spider-Man" Number="110" Volume="1976" Year="1986">
+      <Database Name="stump" Issue="ccf5f435-6670-4f64-a0aa-40f7fe596750" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="272" Year="1986">
       <Database Name="stump" Issue="22191e9e-82fc-4f95-814c-223f7db3fda4" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="110" Volume="1976" Year="1986">
-      <Database Name="stump" Issue="ccf5f435-6670-4f64-a0aa-40f7fe596750" />
+    <Book Series="Secret Wars II" Number="7" Volume="1985" Year="1986">
+      <Database Name="stump" Issue="3b237dfc-90d1-40ad-a217-ae2a316faebe" />
     </Book>
     <Book Series="Web of Spider-Man" Number="11" Volume="1985" Year="1986">
       <Database Name="stump" Issue="b51515bc-0e2f-4502-9da9-2ba204949338" />
     </Book>
-    <Book Series="Secret Wars II" Number="8" Volume="1985" Year="1986">
-      <Database Name="stump" Issue="b81808e2-9e5c-4464-a979-bd4623296208" />
+    <Book Series="The Spectacular Spider-Man" Number="111" Volume="1976" Year="1986">
+      <Database Name="stump" Issue="ab4a9f29-57cd-4704-ab59-9da6d60fe80e" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="273" Year="1986">
       <Database Name="stump" Issue="4532cd39-91c7-4c12-8b98-1afa1571fdca" />
     </Book>
-    <Book Series="The Spectacular Spider-Man" Number="111" Volume="1976" Year="1986">
-      <Database Name="stump" Issue="ab4a9f29-57cd-4704-ab59-9da6d60fe80e" />
+    <Book Series="Secret Wars II" Number="8" Volume="1985" Year="1986">
+      <Database Name="stump" Issue="b81808e2-9e5c-4464-a979-bd4623296208" />
     </Book>
     <Book Series="Web of Spider-Man" Number="12" Volume="1985" Year="1986">
       <Database Name="stump" Issue="028fd861-22fa-4a75-930f-7ff5d81f7bc6" />

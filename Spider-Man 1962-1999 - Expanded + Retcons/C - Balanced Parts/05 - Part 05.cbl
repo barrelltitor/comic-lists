@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man 1962-1999 - Expanded + Retcons - 05 - Part 05</Name>
+  <Name>5. Spider-Man (Expanded+Retcons)</Name>
   <Books>
     <Book Series="Marvel Team-Up" Number="106" Volume="1972" Year="1981">
       <Database Name="stump" Issue="fa0954e8-a617-4bf8-8600-7c670af566fd" />

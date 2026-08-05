@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - Part 01</Name>
+  <Name>1. Spider-Man (Main)</Name>
   <Books>
     <Book Series="Amazing Fantasy" Number="15" Volume="1962" Year="1962">
       <Database Name="stump" Issue="ac1dfa06-fbdf-44ff-88bc-f182935c6725" />
@@ -218,11 +218,11 @@
     <Book Series="Fantastic Four" Number="73" Volume="1961" Year="1968">
       <Database Name="stump" Issue="92468ee3-37ba-45a0-8e1e-629c866906d5" />
     </Book>
-    <Book Series="Marvel Super-Heroes" Number="14" Volume="1967" Year="1968">
-      <Database Name="stump" Issue="bc026a7f-4ec1-4d7e-9742-03fb18f26865" />
-    </Book>
     <Book Series="The Amazing Spider-Man" Number="60" Volume="1963" Year="1968">
       <Database Name="stump" Issue="3f5c78a1-d400-45f3-ba2e-cda6d7244787" />
+    </Book>
+    <Book Series="Marvel Super-Heroes" Number="14" Volume="1967" Year="1968">
+      <Database Name="stump" Issue="bc026a7f-4ec1-4d7e-9742-03fb18f26865" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="61" Volume="1963" Year="1968">
       <Database Name="stump" Issue="445116cc-972a-4a15-b67c-985411c85c69" />
@@ -383,11 +383,11 @@
     <Book Series="The Amazing Spider-Man" Number="107" Year="1972">
       <Database Name="stump" Issue="2fdb4107-0536-4240-9b80-8b037ada3459" />
     </Book>
-    <Book Series="The Amazing Spider-Man" Number="108" Year="1972">
-      <Database Name="stump" Issue="c90e22ad-2788-4729-8c9b-8bfe7bb476a1" />
-    </Book>
     <Book Series="Marvel Team-Up" Number="2" Volume="1972" Year="1972">
       <Database Name="stump" Issue="57e31bd6-440e-43f3-a13d-845f113a815c" />
+    </Book>
+    <Book Series="The Amazing Spider-Man" Number="108" Year="1972">
+      <Database Name="stump" Issue="c90e22ad-2788-4729-8c9b-8bfe7bb476a1" />
     </Book>
     <Book Series="The Amazing Spider-Man" Number="109" Year="1972">
       <Database Name="stump" Issue="0304060b-f4bc-410b-9eee-b49930edd997" />

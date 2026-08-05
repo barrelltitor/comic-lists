@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - 11 - The Next Chapter (1999)</Name>
+  <Name>11. Spider-Man (Main) - The Next Chapter (1999)</Name>
   <Books>
     <Book Series="Webspinners: Tales of Spider-Man" Number="1" Volume="1999" Year="1999">
       <Database Name="stump" Issue="98ea11fe-5af4-4c52-b03e-ca16620721ad" />

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - 07 - Marriage and Michelinie (1988-1990)</Name>
+  <Name>7. Spider-Man (Main) - Marriage and Michelinie (1988-1990)</Name>
   <Books>
     <Book Series="Web of Spider-Man" Number="34" Volume="1985" Year="1988">
       <Database Name="stump" Issue="ec41fef5-90c8-4e6a-81cc-1e40f4a81b2c" />

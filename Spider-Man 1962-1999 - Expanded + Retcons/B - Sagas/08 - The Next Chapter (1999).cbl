@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man 1962-1999 - Expanded + Retcons - 08 - The Next Chapter (1999)</Name>
+  <Name>8. Spider-Man (Expanded+Retcons) - The Next Chapter (1999)</Name>
   <Books>
     <Book Series="Avengers" Number="11" Volume="1998" Year="1998">
       <Database Name="stump" Issue="73412a33-aca2-4748-a9da-208e72ed99e2" />

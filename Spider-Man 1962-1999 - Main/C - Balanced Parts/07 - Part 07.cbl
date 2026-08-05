@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - Part 07</Name>
+  <Name>7. Spider-Man (Main)</Name>
   <Books>
     <Book Series="Venom: Lethal Protector" Number="2" Volume="1993" Year="1993">
       <Database Name="stump" Issue="60bf06a2-3586-4301-b424-adba1de6a2a8" />

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - 01 - Origins and Early Lee Years (1962-1967)</Name>
+  <Name>1. Spider-Man (Main) - Origins and Early Lee Years (1962-1967)</Name>
   <Books>
     <Book Series="Amazing Fantasy" Number="15" Volume="1962" Year="1962">
       <Database Name="stump" Issue="ac1dfa06-fbdf-44ff-88bc-f182935c6725" />

@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man 1962-1999 - Expanded + Retcons - 15 - Part 15</Name>
+  <Name>15. Spider-Man (Expanded+Retcons)</Name>
   <Books>
     <Book Series="Bishop: The Last X-Man" Number="2" Volume="1999" Year="1999">
       <Database Name="stump" Issue="db806667-2237-4b55-a2a1-94a2b8e01928" />

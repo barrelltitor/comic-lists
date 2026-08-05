@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main + Retcons - 07 - Clone Saga Aftermath</Name>
+  <Name>7. Spider-Man (Main+Retcons) - Clone Saga Aftermath</Name>
   <Books>
     <Book Series="The Sensational Spider-Man" Number="12" Volume="1996" Year="1997">
       <Database Name="stump" Issue="fc6d0652-2363-43c3-a311-e28a6c66e277" />

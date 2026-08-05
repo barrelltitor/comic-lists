@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main + Retcons - Part 02</Name>
+  <Name>2. Spider-Man (Main+Retcons)</Name>
   <Books>
     <Book Series="The Amazing Spider-Man" Number="105" Year="1972">
       <Database Name="stump" Issue="80897be1-5d2b-489c-a5e9-14f547c6af09" />
@@ -392,9 +392,6 @@
     <Book Series="Marvel Two-in-One Annual" Number="2" Volume="1976" Year="1977">
       <Database Name="stump" Issue="fd366563-aaf5-4c9f-9da1-11a30d998da5" />
     </Book>
-    <Book Series="Spider-Woman" Number="2" Volume="1978" Year="1978">
-      <Database Name="stump" Issue="28f9cd13-d26d-43b0-83e3-0d2472b455dc" />
-    </Book>
     <Book Series="The Defenders" Number="61" Volume="1972" Year="1978">
       <Database Name="stump" Issue="8d1a8e9f-bcbb-4645-8f26-8f17c4897be1" />
     </Book>
@@ -526,6 +523,9 @@
     </Book>
     <Book Series="Spider-Woman" Number="1" Volume="1978" Year="1978">
       <Database Name="stump" Issue="687ad943-af0c-4aa5-b42f-b7c80e895ea0" />
+    </Book>
+    <Book Series="Spider-Woman" Number="2" Volume="1978" Year="1978">
+      <Database Name="stump" Issue="28f9cd13-d26d-43b0-83e3-0d2472b455dc" />
     </Book>
   </Books>
   <Matchers />

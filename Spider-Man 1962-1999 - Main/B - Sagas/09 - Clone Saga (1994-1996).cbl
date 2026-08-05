@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main - 09 - Clone Saga (1994-1996)</Name>
+  <Name>9. Spider-Man (Main) - Clone Saga (1994-1996)</Name>
   <Books>
     <Book Series="Web of Spider-Man" Number="108" Volume="1985" Year="1994">
       <Database Name="stump" Issue="e4cec250-3226-4913-8d07-6d3dccdf07e6" />

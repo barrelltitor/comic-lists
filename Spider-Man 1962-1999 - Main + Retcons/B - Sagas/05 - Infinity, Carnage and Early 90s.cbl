@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <ReadingList>
-  <Name>Spider-Man Main + Retcons - 05 - Infinity, Carnage and Early 90s</Name>
+  <Name>5. Spider-Man (Main+Retcons) - Infinity, Carnage and Early 90s</Name>
   <Books>
     <Book Series="The Mutant Misadventures of Cloak and Dagger" Number="16" Volume="1988" Year="1991">
       <Database Name="stump" Issue="9bb91da4-474d-4702-8e77-ccc7561e3d48" />
